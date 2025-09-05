@@ -1,0 +1,11 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env files
+*.env
+key.json
+
+# Build outputs
+frontend/build/
